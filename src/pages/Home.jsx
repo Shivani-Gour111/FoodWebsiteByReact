@@ -2,7 +2,7 @@
 import React, { useContext, useState } from 'react';
 import Nav from '../components/Nav';
 import Categories from '../category';
-import Card from '../components/card';
+import Card from '../components/Card';
 import { food_items } from './food';
 import { DataContext } from '../context/UserContext';
 import { RxCross2 } from "react-icons/rx";
